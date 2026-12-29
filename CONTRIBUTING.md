@@ -46,10 +46,10 @@ git push -u origin design/12-home-wireframe
 | 자료 | 위치 | 파일 이름 예시 |
 | --- | --- | --- |
 | 인터뷰, 설문, 경쟁 분석 | `docs/research/` | `competitor-analysis.md` |
-| 문제 정의, 페르소나, 저니맵, IA | `docs/planning/` | `persona-v1.png` |
+| PRD, 문제 정의, 페르소나, 저니맵, IA | `docs/planning/` | `prd.md` |
 | 회의록 | `docs/meetings/` | `2027-01-04.md` |
 | 주간 회고 | `docs/meetings/` | `week-1-review.md` |
-| 와이어프레임, 시안, 프로토타입 이미지 | `design/` | `home-wireframe-v1.png` |
+| 디자인 가이드, 핸드오프, 와이어프레임, 시안 | `design/` | `home-wireframe-v1.png` |
 | 아이콘, 이미지, 3D 파일 | `assets/` | `icon-search.svg` |
 | Figma 원본, 100MB가 넘는 파일 | 외부에 두고 링크만 | README 또는 PR에 링크 |
 
@@ -101,6 +101,14 @@ git push -u origin design/12-home-wireframe
 
 승인을 받으면 올린 사람이 **Squash and merge**로 병합하고 브랜치를 삭제합니다.
 
+## 문서를 서로 맞추는 규칙
+
+- 기능과 흐름은 [PRD](docs/planning/prd.md)를 기준으로 합니다.
+- 기능이 바뀌면 PRD를 먼저 고치고, **같은 PR에서** 유저 저니와 핸드오프도 맞춥니다.
+- 문서마다 담당자를 1명 정합니다. 다른 사람은 담당자에게 먼저 알리고 고칩니다.
+- PRD는 한 문장씩 여러 번 올리지 않고, 논의한 내용을 모아 한 번에 올립니다.
+- 같은 파일을 두 폴더에 복사하지 않고 링크로 연결합니다.
+
 ## 1개월 프로젝트 운영 규칙
 
 - 이슈 하나는 1~2일 안에 끝낼 수 있는 크기로 나누고, 담당자와 마감일을 적습니다.
@@ -118,6 +126,8 @@ git push -u origin design/12-home-wireframe
 
 ## 문제가 생겼을 때
 
+- **푸시가 거부됐을 때**: `git pull origin 내브랜치`로 최신 내용을 받은 뒤 다시 푸시합니다.
+- **브랜치를 잘못 만들었을 때**: 바로 지우지 말고 팀에 먼저 알립니다. 작업이 사라질 수 있습니다.
 - **충돌(conflict)이 났을 때**: 같은 부분을 고친 팀원과 상의한 뒤 남길 내용을 정합니다.
 - **`main`에 잘못 병합했을 때**: 해당 PR의 **Revert** 버튼으로 되돌리는 PR을 만듭니다.
 - `git push --force`는 다른 사람의 작업을 지울 수 있으니 쓰지 않습니다.

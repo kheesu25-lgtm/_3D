@@ -25,6 +25,18 @@
 - Figma: 작성 예정
 - 회의·자료 공간: 작성 예정
 
+## 핵심 문서
+
+팀이 함께 채우고 계속 고치는 문서입니다.
+
+| 문서 | 내용 |
+| --- | --- |
+| [PRD](docs/planning/prd.md) | 목표, 기능 범위, 우선순위. **기능과 흐름의 기준** |
+| [유저 저니](docs/planning/user-journey.md) | 페르소나, 사용 전후 여정, 유저 플로우 |
+| [디자인 가이드](design/design-guide.md) | 색, 글자, 컴포넌트, 문구 |
+| [핸드오프](design/handoff.md) | 화면 목록, 화면별 동작과 예외 |
+| [결정 기록](docs/decisions.md) | 무엇을 왜 정했는지 |
+
 ## 문서 양식
 
 양식을 복사해 새 파일로 저장한 뒤 작성합니다.
@@ -34,16 +46,15 @@
 | 조사·문제 정의 | [인터뷰 기록](docs/research/_interview-template.md), [문제 정의](docs/planning/_problem-definition-template.md) |
 | 프로토타입 테스트 | [사용성 테스트](docs/research/_usability-test-template.md) |
 | 매주 | [회의록](docs/meetings/_template.md), [주간 회고](docs/meetings/_weekly-review-template.md) |
-| 결정할 때마다 | [결정 기록](docs/decisions.md)에 한 줄 추가 |
 
 ## 폴더 구조
 
 ```text
 docs/
   research/   리서치, 인터뷰, 경쟁 분석
-  planning/   문제 정의, 페르소나, 유저 저니, IA
+  planning/   PRD, 문제 정의, 유저 저니, IA
   meetings/   회의록, 주간 회고
-design/       시안, 프로토타입 이미지
+design/       디자인 가이드, 핸드오프, 시안
 assets/       이미지, 아이콘, 3D 파일
 ```
 

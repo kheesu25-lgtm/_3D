@@ -1,2 +1,2 @@
 # Windows와 Mac의 줄바꿈 차이를 자동으로 맞춤
-* text=auto
+* text=auto eol=lf
