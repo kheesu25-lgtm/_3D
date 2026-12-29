@@ -1,0 +1,26 @@
+# 운영체제
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터
+.vscode/
+.idea/
+
+# 비밀 값
+.env
+.env.*
+!.env.example
+
+# 웹 개발
+node_modules/
+dist/
+build/
+.next/
+.vercel/
+*.log
+
+# 디자인·3D 자동 백업
+*.blend[0-9]
+*.blend[0-9][0-9]
+~$*
