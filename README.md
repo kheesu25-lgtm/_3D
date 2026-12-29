@@ -34,13 +34,26 @@
 | 3주차 | UI 디자인, 프로토타입 | 디자인 시안, 프로토타입 |
 | 4주차 | 사용성 테스트, 개선, 발표 | 테스트 결과, 최종안, 발표 자료 |
 
+주차별 할 일과 다음 단계로 넘어가는 기준은 [1개월 일정](docs/schedule.md)에 있습니다.
+
+## 문서 양식
+
+양식을 복사해 새 파일로 저장한 뒤 작성합니다.
+
+| 시기 | 양식 |
+| --- | --- |
+| 1주차 | [인터뷰 기록](docs/research/_interview-template.md), [문제 정의](docs/planning/_problem-definition-template.md) |
+| 4주차 | [사용성 테스트](docs/research/_usability-test-template.md) |
+| 매주 | [회의록](docs/meetings/_template.md), [주간 회고](docs/meetings/_weekly-review-template.md) |
+| 결정할 때마다 | [결정 기록](docs/decisions.md)에 한 줄 추가 |
+
 ## 폴더 구조
 
 ```text
 docs/
   research/   리서치, 인터뷰, 경쟁 분석
   planning/   문제 정의, 페르소나, 유저 저니, IA
-  meetings/   회의록
+  meetings/   회의록, 주간 회고
 design/       시안, 프로토타입 이미지
 assets/       이미지, 아이콘, 3D 파일
 ```

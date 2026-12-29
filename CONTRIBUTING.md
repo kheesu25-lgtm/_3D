@@ -48,6 +48,7 @@ git push -u origin design/12-home-wireframe
 | 인터뷰, 설문, 경쟁 분석 | `docs/research/` | `competitor-analysis.md` |
 | 문제 정의, 페르소나, 저니맵, IA | `docs/planning/` | `persona-v1.png` |
 | 회의록 | `docs/meetings/` | `2027-01-04.md` |
+| 주간 회고 | `docs/meetings/` | `week-1-review.md` |
 | 와이어프레임, 시안, 프로토타입 이미지 | `design/` | `home-wireframe-v1.png` |
 | 아이콘, 이미지, 3D 파일 | `assets/` | `icon-search.svg` |
 | Figma 원본, 100MB가 넘는 파일 | 외부에 두고 링크만 | README 또는 PR에 링크 |
@@ -99,6 +100,16 @@ git push -u origin design/12-home-wireframe
 - 문제가 없으면 **Approve**를 누릅니다.
 
 승인을 받으면 올린 사람이 **Squash and merge**로 병합하고 브랜치를 삭제합니다.
+
+## 1개월 프로젝트 운영 규칙
+
+- 이슈 하나는 1~2일 안에 끝낼 수 있는 크기로 나누고, 담당자와 마감일을 적습니다.
+- 작업이 덜 끝났어도 2일에 한 번은 Draft PR로 공유합니다.
+- 그 주의 결과물은 주간 회고 전까지 병합합니다.
+- 중요한 결정은 [결정 기록](docs/decisions.md)에 이유와 함께 남깁니다.
+- 3주차부터 나온 새 기능은 이슈로만 남기고, 발표 2일 전부터는 디자인을 바꾸지 않습니다.
+
+주차별 할 일과 일정이 밀릴 때의 기준은 [1개월 일정](docs/schedule.md)을 봐 주세요.
 
 ## 올리면 안 되는 것
 
